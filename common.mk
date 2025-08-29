@@ -114,6 +114,9 @@ PRODUCT_COPY_FILES += \
 
 $(call soong_config_set,qtidisplay,target_uses_tp10_ubwc_for_10bit,true)
 
+# Dolby
+$(call inherit-product, hardware/dolby/dolby.mk)
+
 # Doze
 PRODUCT_PACKAGES += \
     OplusDoze \
