@@ -186,12 +186,14 @@ ro.surface_flinger.has_wide_color_display=true
 ro.surface_flinger.protected_contents=true
 ro.surface_flinger.set_touch_timer_ms=0
 ro.surface_flinger.supports_background_blur=1
+ro.surface_flinger.uclamp.min=165
 ro.surface_flinger.use_color_management=true
 ro.surface_flinger.use_content_detection_for_refresh_rate=true
 ro.surface_flinger.wcg_composition_dataspace=143261696
 vendor.opengles.version=196610
 
-# HWUI
+# ADPF
+debug.sf.enable_adpf_cpu_hint=true
 debug.hwui.use_hint_manager=true
 debug.hwui.target_cpu_time_percent=30
 
