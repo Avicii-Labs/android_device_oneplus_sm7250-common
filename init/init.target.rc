@@ -37,11 +37,16 @@ on init
     chown system system /dev/cpuctl/top-app/cpu.uclamp.min
     chown system system /dev/cpuctl/top-app/cpu.uclamp.latency_sensitive
     chown system system /dev/cpuctl/foreground/cpu.uclamp.min
+    chown system system /dev/cpuctl/foreground/cpu.uclamp.latency_sensitive
     chown system system /dev/stune/top-app/schedtune.boost
     chmod 0664 /dev/cpuctl/top-app/cpu.uclamp.min
     chmod 0664 /dev/cpuctl/top-app/cpu.uclamp.latency_sensitive
     chmod 0664 /dev/cpuctl/foreground/cpu.uclamp.min
+    chmod 0664 /dev/cpuctl/foreground/cpu.uclamp.latency_sensitive
     chmod 0664 /dev/stune/top-app/schedtune.boost
+
+    # RT uclamp uses the scheduler's 0..1024 scale.
+    write /proc/sys/kernel/sched_util_clamp_min_rt_default 128
 
     #Moving to init as this is needed for qseecomd
     wait /dev/block/platform/soc/${ro.boot.bootdevice}
