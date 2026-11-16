@@ -310,6 +310,11 @@ PRODUCT_PACKAGES += \
     android.hardware.power-service.lineage-libperfmgr \
     libqti-perfd-client
 
+PRODUCT_VENDOR_PROPERTIES += \
+    vendor.powerhal.interaction.min=200 \
+    vendor.powerhal.interaction.max=800 \
+    vendor.powerhal.interaction.offset=100
+
 # Sensors
 PRODUCT_PACKAGES += \
     android.hardware.sensors-service.multihal \
