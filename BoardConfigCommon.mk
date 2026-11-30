@@ -92,6 +92,7 @@ BOARD_MKBOOTIMG_ARGS += --header_version $(BOARD_BOOT_HEADER_VERSION)
 BOARD_RAMDISK_USE_LZ4 := true
 TARGET_KERNEL_SOURCE := kernel/oneplus/sm7250
 TARGET_KERNEL_CONFIG := vendor/lito-perf_defconfig
+TARGET_KERNEL_NO_GCC := true
 
 # Platform
 BOARD_USES_QCOM_HARDWARE := true
