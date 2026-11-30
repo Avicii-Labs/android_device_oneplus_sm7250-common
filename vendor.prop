@@ -164,7 +164,9 @@ persist.sys.fuse.passthrough.enable=true
 vendor.gatekeeper.disable_spu=true
 
 # Graphics
-debug.renderengine.blur_algorithm=kawase2
+debug.renderengine.blur_algorithm=kawase_darkmoon
+debug.renderengine.preallocate_blur_buffers=true
+ro.launcher.blur.appLaunch=0
 debug.sf.enable_advanced_sf_phase_offset=1
 debug.sf.enable_gl_backpressure=false
 debug.sf.enable_hwc_vds=1
