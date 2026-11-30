@@ -126,7 +126,8 @@ PRODUCT_PACKAGES += \
 
 # fastbootd
 PRODUCT_PACKAGES += \
-    android.hardware.fastboot@1.1-impl.custom
+    android.hardware.fastboot@1.1-impl.custom \
+    fastbootd
 
 # Face unlock
 PRODUCT_COPY_FILES += \
