@@ -83,6 +83,7 @@ BOARD_KERNEL_CMDLINE := \
     loop.max_part=7 \
     lpm_levels.sleep_disabled=1 \
     msm_rtb.filter=0x237 \
+    rcu_nocbs=0-7 \
     reboot=panic_warm \
     service_locator.enable=1 \
     swiotlb=2048
